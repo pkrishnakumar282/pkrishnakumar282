@@ -64,20 +64,7 @@ I'm a B.Tech student in **Artificial Intelligence and Machine Learning** at **Ko
 
 [Explore my repositories →](https://github.com/pkrishnakumar282?tab=repositories)
 
-## What I'm Exploring
 
-```mermaid
-flowchart LR
-    A["Machine Learning"] --> B["AI Applications"]
-    B --> C["Backend APIs"]
-    C --> D["Containerization"]
-    D --> E["ML Deployment"]
-```
-
-- Local LLM applications and hybrid search
-- Reproducible model training and inference workflows
-- Containerized services and deployment automation
-- System monitoring and reliable AI applications
 
 ## Education & Certifications
 
