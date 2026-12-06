@@ -7,7 +7,7 @@
 
 Building intelligent applications, backend services, and reproducible ML workflows.
 
-[![LinkedIn](www.linkedin.com/in/krishnakumar-p-269484378)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Krishnakumar%20P-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/krishnakumar-p-269484378)
 [![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:p.krishnakumar282@gmail.com)
 [![Docker Hub](https://img.shields.io/badge/Docker%20Hub-Projects-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://hub.docker.com/r/krishnakumar282/fabric-inspection-system)
 
